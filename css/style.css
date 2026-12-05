@@ -38,3 +38,31 @@
 .btn-menu:active {
     background-color: #e1eacd;
 }
+
+/* tabulka ceny */
+.tabulka_cena {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabulka_cena th,
+.tabulka_cena td {
+    border: 1px solid #04AA6D;
+    padding: 8px;
+}
+
+.sl1 {
+    width: 30%;
+}
+
+.sl2 {
+    width: 50%;
+}
+
+.sl3 {
+    width: 10%;
+}
+
+.sl4 {
+    width: 10%;
+}
