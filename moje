@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Stef Lauko</title>
+</head>
+
+
+<body>
+	<div class="header">
+		<table>
+			<tr>
+				<td><img src="images/logo_stef_1.png" width="100"> </td>
+				<td><h1>Štěpánka Lauková    Learning Support</h1></td>
+			</tr>
+		</table>	
+	</div>	
+    <div class="main">
+	<a href="Index.html" class="btn-menu">Úvod</a>
+	<a href="Moje.html" class="btn-menu">O mne</a>
+	<a href="Kontakt.html" class="btn-menu">Kontakt</a>
+		<p>Tady bude moje</p>
+
+		<button onclick="alert('Ahoj!')">Klikni na mě</button>
+	</div>
+</body>
+</html>
