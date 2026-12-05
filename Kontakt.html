@@ -27,7 +27,20 @@
 		<a href="Kontakt.html" class="btn-menu">Kontakt</a>
 		<p>Tady budou kontakty</p>
 
-		<button onclick="alert('Ahoj!')">Klikni na mě</button>
+		<form action="https://formsubmit.co/zdenek9danek@centrum.cz" method="POST">
+
+			<label>Jméno:</label><br>
+			<input type="text" name="jmeno" required><br><br>
+
+			<label>Email:</label><br>
+			<input type="email" name="email" required><br><br>
+
+			<label>Zpráva:</label><br>
+			<textarea name="zprava" rows="5" cols="40"></textarea><br><br>
+
+			<button type="submit">Odeslat</button>
+
+		</form>
 	</div>
 </body>
 </html>
