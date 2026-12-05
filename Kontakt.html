@@ -25,25 +25,34 @@
 		<a href="Sluzby.html" class="btn-menu">Nabídka služeb</a>
 		<a href="Cenik.html" class="btn-menu">Ceník</a>
 		<a href="Kontakt.html" class="btn-menu">Kontakt</a>
-		<p>Tady budou kontakty</p>
-
-		<form action="https://formsubmit.co/zdenek9danek@centrum.cz" method="POST">
+		<p>Kontakt</p>
 		
-		    
+		<div>
+		    <table>
+			   <tr><td>Telefon : </td> <td>+420 602 621 924 </td></tr>
+			   <tr><td>E-mail : </td><td><a href="mailto:stepanka.learning2support@gmail.com">stepanka.learning2support@gmail.com</a> </td></tr>
+			   <tr><td></td></tr>
+			</table>
+            <br><br><br><br><br><br>
+			
+		<form action="https://formsubmit.co/zdenek9danek@centrum.cz" method="POST">
+
             <input type="hidden" name="_next"value="https://steflauko.github.io/dekujeme.html">
-
-			<label>Jméno:</label><br>
-			<input type="text" name="jmeno" required><br><br>
-
-			<label>Email:</label><br>
-			<input type="email" name="email" required><br><br>
-
-			<label>Zpráva:</label><br>
-			<textarea name="zprava" rows="5" cols="40"></textarea><br><br>
-
-			<button type="submit">Odeslat</button>
-
+			<p>Poslat zprávu : </p>
+         	<table> 
+				<tr>
+					<td><label>Jméno:</label></td><td><input type="text" name="jmeno" required></td>
+					<td><label>Mobil:</label><td><td><input type="mobil" name="mobil" required><td>
+					<td><label>Email:</label><td><td><input type="email" name="email" required><td>
+				</tr>
+			</table>
+			<table>
+				<tr><td><label>Zpráva:</label></td><td><textarea name="zprava" rows="5" cols="40"></textarea></td></tr>
+				<tr><td> <button type="submit">Odeslat</button></td></tr>
+            </table> 
+			
 		</form>
+		<div>
 	</div>
 </body>
 </html>
