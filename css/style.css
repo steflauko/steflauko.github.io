@@ -23,8 +23,8 @@
 
 /* nastavení tlačítka */
 .btn-menu {
-    background-color: #04AA6D;
-    color: white;
+    background-color: #a1e3d8;
+    color: black;
     padding: 10px 20px;
     text-decoration: none;
     border-radius: 10px;
@@ -32,7 +32,7 @@
 }
 
 .btn-menu:hover {
-    background-color: #038f5a;
+    background-color: #069a8e;
 }
 
 .btn-menu:active {
