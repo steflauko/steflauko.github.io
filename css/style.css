@@ -1,7 +1,7 @@
 /* nastavení hlavičky */
 .header  {
 	  border-radius: 25px;
-	  border: 2px solid #04AA6D;
+	  border: 2px solid #069a8e;
 	  padding: 20px; 
 	  width: 100%;
 	  min-height: 150px;
@@ -11,8 +11,8 @@
 /* nastavení hlavního bloku */
 .main {
 	 border-radius: 25px;
-     border: 2px solid #04AA6D;
-	 background-color:#e1eacd;
+     border: 2px solid #069a8e;
+	 background-color:#a1e3d8;
 	 
 	 
 	 width: 80%;
@@ -23,8 +23,8 @@
 
 /* nastavení tlačítka */
 .btn-menu {
-    background-color: #a1e3d8;
-    color: black;
+    background-color: #069a8e;
+    color: white;
     padding: 10px 20px;
     text-decoration: none;
     border-radius: 10px;
@@ -32,7 +32,7 @@
 }
 
 .btn-menu:hover {
-    background-color: #069a8e;
+    background-color: #055049;
 }
 
 .btn-menu:active {
