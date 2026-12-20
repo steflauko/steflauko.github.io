@@ -117,4 +117,18 @@
     margin-left: 15px;
 }
 
+/* Nastavení pro mobilní telefony */
+
+@media screen and (max-width: 768px) {
+
+    .obrazek-hlavicka {
+        position: static;
+        display: block;
+        width: 70px;
+        height: auto;
+        margin: 15px auto;
+    }
+
+}
+
 
