@@ -15,6 +15,11 @@
 			<tr>
 				<td><img src="images/logo_stef_1.png" width="100"> </td>
 				<td><h1>Štěpánka Lauková    Learning Support</h1></td>
+				<td style="text-align: right;">
+				<div class="datum-cas">
+                <span id="datum"></span>
+                <span id="cas"></span>
+				</td>
 			</tr>
 		</table>	
 	</div>	
@@ -25,6 +30,9 @@
 		<a href="Sluzby.html" class="btn-menu">Nabídka služeb</a>
 		<a href="Cenik.html" class="btn-menu">Ceník</a>
 		<a href="Kontakt.html" class="btn-menu">Kontakt</a>
+		
+		<img src="images/duvera.png" class="obrazek-hlavicka" alt="Komunikace a logopedie">
+		
 		<p>Publikační činnost</p>
 
 	    <div>
@@ -65,5 +73,25 @@
 			</table>
 		</div> 
 	</div>
+	
+	<script>
+		function aktualizujCas() {
+			const ted = new Date();
+
+			document.getElementById("datum").textContent =
+				ted.toLocaleDateString("cs-CZ", {
+					weekday: "long",
+					day: "numeric",
+					month: "long",
+					year: "numeric"
+				});
+
+			document.getElementById("cas").textContent =
+				ted.toLocaleTimeString("cs-CZ");
+		}
+
+		aktualizujCas();
+		setInterval(aktualizujCas, 1000);
+	</script>
 </body>
 </html>

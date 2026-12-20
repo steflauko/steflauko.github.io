@@ -17,17 +17,28 @@
 		<table>
 			<tr>
 				<td><img src="images/logo_stef_1.png" width="100"> </td>
-				<td><h1>Štěpánka Lauková    Learning Support</h1></td>
+				<td><h1>Štěpánka Lauková    Learning Support</h1></td>	
+			    <td style="text-align: right;">
+					<div class="datum-cas">
+						<span id="datum"></span>
+						<span id="cas"></span>
+					</div>
+				</td>
+			    
 			</tr>
 		</table>	
 	</div>	
     <div class="main">
+	
 		<a href="index.html" class="btn-menu">Úvod</a>
 		<a href="Moje.html" class="btn-menu">O mně</a>
 		<a href="Publikace.html" class="btn-menu">Publikační činnost</a>
 		<a href="Sluzby.html" class="btn-menu">Nabídka služeb</a>
 		<a href="Cenik.html" class="btn-menu">Ceník</a>
 		<a href="Kontakt.html" class="btn-menu">Kontakt</a>
+		
+		<img src="images/pokrok.png" class="obrazek-hlavicka" alt="Komunikace a logopedie">
+		
 	    <p>Úvod</p>
 		<div>
 		    <br>
@@ -48,5 +59,25 @@
 		</div> 
 		
 	</div>
+	
+	<script>
+		function aktualizujCas() {
+			const ted = new Date();
+
+			document.getElementById("datum").textContent =
+				ted.toLocaleDateString("cs-CZ", {
+					weekday: "long",
+					day: "numeric",
+					month: "long",
+					year: "numeric"
+				});
+
+			document.getElementById("cas").textContent =
+				ted.toLocaleTimeString("cs-CZ");
+		}
+
+		aktualizujCas();
+		setInterval(aktualizujCas, 1000);
+	</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 }
 
 /* nastavení hlavního bloku */
-.main {
+.main {	
 	 border-radius: 25px;
      border: 2px solid #069a8e;
 	 background-color:#a1e3d8;
@@ -19,6 +19,27 @@
     /* max-width: 1200px;*/
      margin: 0 auto;
      padding: 20px;
+	 
+	 position: relative;
+	 
+}
+
+.obrazek-hlavicka {
+	border-radius: 25px;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    width: 100px;
+    height: auto;
+}
+
+.obrazek-dlouhy {
+	border-radius: 25px;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    width: 500px;
+    height: auto;
 }
 
 /* nastavení tlačítka */
@@ -66,3 +87,25 @@
 .sl4 {
     width: 10%;
 }
+
+/* čas a datum*/
+.datum-cas {
+    background-color: #e8f5e9;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+	margin: 50px;
+}
+.datum-cas {
+    text-align: right;
+    padding: 10px;
+}
+
+#cas {
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+

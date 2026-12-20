@@ -15,6 +15,11 @@
 			<tr>
 				<td><img src="images/logo_stef_1.png" width="100"> </td>
 				<td><h1>Štěpánka Lauková    Learning Support</h1></td>
+				<td style="text-align: right;">
+				<div class="datum-cas">
+                <span id="datum"></span>
+                <span id="cas"></span>
+				</td>
 			</tr>
 		</table>	
 	</div>	
@@ -30,6 +35,7 @@
 		<div>
 		    <table>
 			  <!---<tr><td>Telefon : </td> <td>+420 773 227 573 </td></tr> -->
+			   <tr><td>ICO : </td> <td>30378915 </td></tr>
 			   <tr><td>E-mail : </td><td><a href="mailto:stepanka.learning2support@gmail.com">stepanka.learning2support@gmail.com</a> </td></tr>
 			   <tr><td></td></tr>
 			</table>
@@ -54,5 +60,25 @@
 		</form>
 		<div>
 	</div>
+	
+	<script>
+		function aktualizujCas() {
+			const ted = new Date();
+
+			document.getElementById("datum").textContent =
+				ted.toLocaleDateString("cs-CZ", {
+					weekday: "long",
+					day: "numeric",
+					month: "long",
+					year: "numeric"
+				});
+
+			document.getElementById("cas").textContent =
+				ted.toLocaleTimeString("cs-CZ");
+		}
+
+		aktualizujCas();
+		setInterval(aktualizujCas, 1000);
+	</script>
 </body>
 </html>
