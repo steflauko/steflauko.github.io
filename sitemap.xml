@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Úvodní stránka -->
+    <url>
+        <loc>https://steflauko.github.io/</loc>
+    </url>
+
+    <!-- O mně -->
+    <url>
+        <loc>https://steflauko.github.io/Moje.html</loc>
+    </url>
+
+    <!-- Nabídka služeb -->
+    <url>
+        <loc>https://steflauko.github.io/Sluzby.html</loc>
+    </url>
+
+    <!-- Publikační činnost -->
+    <url>
+        <loc>https://steflauko.github.io/Publikace.html</loc>
+    </url>
+
+    <!-- Ceník -->
+    <url>
+        <loc>https://steflauko.github.io/Cenik.html</loc>
+    </url>
+
+    <!-- Kontakt -->
+    <url>
+        <loc>https://steflauko.github.io/Kontakt.html</loc>
+    </url>
+
+</urlset>
