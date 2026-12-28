@@ -47,22 +47,22 @@
 			
 		<form action="https://formsubmit.co/stepanka.learning2support@gmail.com" method="POST">
 
-            <input type="hidden" name="_next"value="https://steflauko.github.io/dekujeme.html">
+            <input type="hidden" name="_next" value="https://steflauko.github.io/dekujeme.html">
 			<p>Poslat zprávu : </p>
          	<table> 
 				<tr>
-					<td><label>Jméno:</label></td><td><input type="text" name="jmeno" required></td>
-					<td><label>Mobil:</label><td><td><input type="mobil" name="mobil" required><td>
-					<td><label>Email:</label><td><td><input type="email" name="email" required><td>
+					<td><label for="jmeno">Jméno:</label></td><td><input type="text" id="jmeno" name="jmeno" required></td>
+					<td><label for="mobil">Mobil:</label></td><td><input type="tel" id="mobil" name="mobil" required></td>
+					<td><label for="email">Email:</label></td><td><input type="email" id="email" name="email" required></td>
 				</tr>
 			</table>
 			<table>
-				<tr><td><label>Zpráva:</label></td><td><textarea name="zprava" rows="5" cols="40"></textarea></td></tr>
+				<tr><td><label for="zprava">Zpráva:</label></td><td><textarea id="zprava" name="zprava" rows="5" cols="40"></textarea></td></tr>
 				<tr><td> <button type="submit">Odeslat</button></td></tr>
             </table> 
 			
 		</form>
-		<div>
+		</div>
 	</div>
 	
 	<script>
